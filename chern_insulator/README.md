@@ -67,29 +67,7 @@ The runner uses flux 2π/5, one filled band, a cut at half the cylinder length, 
 3. Multiply this weight by the partial-translation and charge-rotation overlaps for the two copies. Average the resulting complex samples to obtain the mean T.
 4. Evaluate C = −3 arg(T)/(2π). The reported standard error rescales the upstream phase uncertainty by 3/(2π). Check the magnitude and uncertainty of T when its mean is small.
 
-## 4. Optional reproduction of the Fig. 3(b) parameter scan
-
-The input table `inputs/fig3b.csv` follows the preprint’s Appendix D.4. It fixes the length at 20 and uses circumferences 15, 30 and 45 with probabilities from 0.1 to 0.9 at intervals of 0.1. Each point uses 2,500 trajectories, increasing to 10,000 for circumferences 30 and 45 at probabilities 0.7, 0.8 and 0.9. The seeds are new, deterministic choices. Independent Monte Carlo estimates will fluctuate.
-
-Check the plan first. This command validates 27 parameter sets and 112,500 trajectories without running them.
-
-```sh
-python run_spin_hall.py inputs/fig3b.csv results/fig3b --plan
-```
-
-The following command launches the full scan. It requires substantially more time than the demo. The input plan, small examples and a two-trajectory check at 20 × 45 were tested. The complete scan was not run. For a pilot, copy a few rows into a new table and reduce the `nsample` values. The baseline sweep in Section 5 uses much smaller samples.
-
-```sh
-python run_spin_hall.py inputs/fig3b.csv results/fig3b
-```
-
-To plot the estimates with one-standard-error bars after the scan finishes, run the following command.
-
-```sh
-python plot_spin_hall.py results/fig3b/summary.csv results/fig3b/spin_hall.pdf
-```
-
-## 5. Other examples and reference files
+## 4. Other examples and reference files
 
 The following commands were tested with the same environment. The wall times are medians of three runs on the test host. The first plot can take longer as Matplotlib builds its font cache.
 
