@@ -1,0 +1,7 @@
+numpy==2.1.2
+cotengra==0.8.4
+autoray==0.11.0
+opt_einsum==3.4.0
+pfapack==1.1.1
+scipy==1.18.1
+matplotlib==3.10.3

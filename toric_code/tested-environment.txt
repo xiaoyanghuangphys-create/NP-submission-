@@ -1,0 +1,16 @@
+autoray==0.11.0
+contourpy==1.4.0
+cotengra==0.8.4
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.10.3
+numpy==2.1.2
+opt_einsum==3.4.0
+packaging==26.4
+pfapack==1.1.1
+pillow==13.0.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+scipy==1.18.1
+tzdata==2026.6
